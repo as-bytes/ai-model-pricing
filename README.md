@@ -10,6 +10,7 @@
 
 | Product          | Plan       | Price ↓   | Additional Models                                              | URL                                                            |
 | ---------------- | ---------- | --------- | -------------------------------------------------------------- | -------------------------------------------------------------- |
+| Muse Code        | Normal     | 4,29 EUR  | Muse Spark, Muse Wonder, Muse Image                            | https://accountscenter.meta.com/muse_code                      |
 | Google Gemini    | AI Plus    | 4,99 EUR  | Gemini Flash 3.5, Gemini 3.1 Pro                               | https://one.google.com/ai                                      |
 | OpenScale        | Lite       | 5,00 USD  | Deepseek 4.1 Flash, GLM 5.3 Flash                              | https://openscale.so/unlimited#plans                           |
 | Xiaomi MiMo      | Lite       | 6.00 USD  | MiMo 2.5 Pro / ASR / TTS                                       | https://platform.xiaomimimo.com/token-plan                     |
