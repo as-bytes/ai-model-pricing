@@ -26,7 +26,7 @@
 | Sakana AI Fugu   | Standard   | 20,00 USD | Fugu Ultra                                                     | https://sakana.ai/fugu/                                        |
 | Cursor           | Pro        | 20,00 USD | Composer, Opus, GPT, Gemini, Grok                              | https://cursor.com/de/pricing                                  |
 | Github Copilot   | Pro        | 10,00 USD | GPT 5.5, Gemini 3.5 Flash, Claude Sonnet 4.6, Grok Code Fast 1 | https://github.com/features/copilot/plans                      |
-| MiniMax          | Plus       | 20,00 USD | MiniMax M3.0                                                   | https://platform.minimax.io/subscribe/token-plan               |
+| MiniMax Code     | Go         | 20,00 USD | MiniMax M3.1 Flash, Minimax M4, DeepSeek-Flash-1214            | https://platform.minimax.io/subscribe/token-plan               |
 | Ollama           | Pro        | 20,00 USD | GLM 5.1, Qwen 3.6, MiniMax M2.7, Kimi K2.6, Deepseek V4 Pro    | https://ollama.com/pricing                                     |
 | Windsurf         | Pro        | 20,00 USD | SWE 1.6                                                        | https://windsurf.com/pricing                                   |
 
